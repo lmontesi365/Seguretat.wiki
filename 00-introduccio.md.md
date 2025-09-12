@@ -1,5 +1,5 @@
-# Introducción
+# Introducció
 
-La **seguridad informática** es fundamental en un mundo digitalizado, donde la información y los sistemas están constantemente expuestos a amenazas. Proteger los datos y los equipos es esencial tanto para personas como para organizaciones.
+La **seguretat informàtica** és fonamental en un món digitalitzat, on la informació i els sistemes estan constantment exposats a amenaces. Protegir les dades i els equips és essencial tant per a persones com per a organitzacions.
 
-En esta documentación aprenderás los conceptos básicos de la seguridad informática, sus tipos y cómo se aplican en la vida real.
+En aquesta documentació aprendràs els conceptes bàsics de la seguretat informàtica, els seus tipus i com s'apliquen a la vida real.
