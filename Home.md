@@ -1,13 +1,9 @@
-Welcome to the Seguretat informatica
-seguretat/
-└── docs/
-    ├── 00-introduccion.md
-    ├── 01-definicion-seguridad-informatica.md
-    ├── 02-tipos-seguridad/
-    │     ├── 02-1-activa-vs-pasiva.md
-    │     └── 02-2-fisica-vs-logica.md
-    ├── 03-ejemplos.md
-    ├── img/
-    │     ├── defensa-capas.png
-    │     └── ejemplo-backup.png
-    └── README.md
+# Seguretat Informàtica
+
+Índex de continguts:
+- [Introducció](00-introduccio.md)
+- [Definició de Seguretat Informàtica](01-definicio-seguretat-informatica.md)
+- [Tipus de Seguretat](02-tipus-seguretat/)
+  - [Seguretat Activa vs Passiva](02-tipus-seguretat/02-1-activa-vs-passiva.md)
+  - [Seguretat Física vs Lògica](02-tipus-seguretat/02-2-fisica-vs-logica.md)
+- [Exemples i casos pràctics](03-exemples.md)
