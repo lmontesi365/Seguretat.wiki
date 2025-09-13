@@ -5,12 +5,21 @@
 - **[WSL:Windows Subsytem Linux)](WSL)**
 # Act 1
 - **[Conceptes de Seguretat](00Conceptes)**
-- **[Linux](Linux)**
-- **[Windows](Windows)**
+
+### Linux
+- **[Shell de Linux](Shell)**
+- **[Políticas de contrasenyes Linux](Polítiques_Linux)**
+- **[Llista de control d'Accés a Linux](ACL_Linux)**
+
+### Windows
+- **[PowerShell a Windows](Powershell_Windows)**
+- **[Políticas de contrasenyes Windows](Polítiques_Windows)**
 
 # Act 2
 - **[Tipus Còpies de seguretat](Còpies-de-seguretat)**
+### Linux
 - **[Linux](Linux)**
+### Windows
 - **[Windows](Windows)**
 # Act 3
 - **[Tallafocs i monitoratge de xarxes](Tallafocs)**
