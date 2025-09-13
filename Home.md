@@ -21,6 +21,8 @@
 
 - **[Legislació de seguretat i protecció de dades](Normativa)**
 ---
+Glosari wiki
+- **[Glosari](icones)**
 
 > Fes clic a cada tema per accedir a la informació corresponent.
 
