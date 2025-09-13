@@ -3,16 +3,19 @@
 # Índex
 # Act1
 - **[Conceptes de Seguretat](Conceptes)**
-- **[Antivirus](Antivirus)**
 - **[Linux](Linux)**
 - **[Windows](Windows)**
 
 # Act2
-- **[Còpies de seguretat](Còpies-de-seguretat)**
-
+- **[Tipus Còpies de seguretat](Còpies-de-seguretat)**
+- **[Linux](Linux)**
+- **[Windows](Windows)**
 # Act3
- - **[Tallafocs i monitoratge de xarxes](Tallafocs)**
-# Normativa
+- **[Tallafocs i monitoratge de xarxes](Tallafocs)**
+- **[Linux](Linux)**
+- **[Windows](Windows)**
+
+# Normativa Act 1,2 i 3
 
 - **[Legislació de seguretat i protecció de dades](Normativa)**
 ---
