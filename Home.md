@@ -3,16 +3,16 @@
 # Índex
 # Entorn de treball 
 - **[WSL:Windows Subsytem Linux)](WSL)**
-# Act1
+# Act 1
 - **[Conceptes de Seguretat](Conceptes)**
 - **[Linux](Linux)**
 - **[Windows](Windows)**
 
-# Act2
+# Act 2
 - **[Tipus Còpies de seguretat](Còpies-de-seguretat)**
 - **[Linux](Linux)**
 - **[Windows](Windows)**
-# Act3
+# Act 3
 - **[Tallafocs i monitoratge de xarxes](Tallafocs)**
 - **[Linux](Linux)**
 - **[Windows](Windows)**
