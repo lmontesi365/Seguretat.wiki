@@ -19,7 +19,7 @@ Són mesures que **redueixen l'impacte** quan ja ha tingut lloc un incident.
 | **Intervenció directa de l’administrador** | Actua directament per neutralitzar amenaces                         | No intervé directament en temps real                |
 | **Prevenció**                        | Prevenció i resposta activa davant amenaces                         | Prevenció mitjançant barreres físiques o lògiques   |
 
-## Imatge il·lustrativa
+
 
 Exemples de seguretat activa i passiva
 
@@ -28,4 +28,5 @@ Exemples de seguretat activa i passiva
 | Prevé incidents           | Minimitza danys           |
 | Antivirus, firewall       | Còpies de seguretat       |
 | Monitorització en temps real | Auditoria post-incident  |
+
 ![Defensa en capes](../img/defensa-capes.png)
