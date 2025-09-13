@@ -1,5 +1,5 @@
 - [Introducció](1-0-introduccio.md)
-- [Definició de Seguretat Informàtica](1-1-definicio-seguretat-informatica.md)
+- [Definició de Seguretat Informàtica](1_1-definicio-seguretat-informatica.md)
 - Tipus de Seguretat
   - [Seguretat Activa vs Passiva](1-2-activa-vs-passiva.md)
     - [Activitat: Activa vs Passiva](1-2-1-exercici-activa-passiva.md)
