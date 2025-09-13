@@ -1,6 +1,8 @@
 # Seguretat Informàtica-M226
 
 # Índex
+# Entorn de treball 
+- **[WSL:Windows Subsytem Linux)](WSL)**
 # Act1
 - **[Conceptes de Seguretat](Conceptes)**
 - **[Linux](Linux)**
