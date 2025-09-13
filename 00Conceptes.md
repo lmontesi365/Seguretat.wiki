@@ -2,6 +2,6 @@
 - [Definició de Seguretat Informàtica](1_1-definicio-seguretat-informatica.md)
 - Tipus de Seguretat
   - [Seguretat Activa vs Passiva](1-2-activa-vs-passiva.md)
-    - [Activitat: Activa vs Passiva](1-2-1-exercici-activa-passiva.md)
+    - [Activitat: Activa vs Passiva](1-2_1-exercici-activa-passiva.md)
   - [Seguretat Física vs Lògica](1-3-fisica-logica.md)
-    - [Exemples i casos pràctics](1-3-1-exemples.md)
+    - [Exemples i casos pràctics](1-3_1-exemples.md)
