@@ -18,7 +18,7 @@
 - **[Llista de control d'Accés a Windows](ACL_Windows)**
 * - **[EXEMPLES ACL's Windows](EXEMPLES_ACL_Windows)** 
 * - **[EXEMPLES 2 ACL's Windows](EXEMPLES2_ACL_Windows)** 
-- **[ACL's Windows-Linux Exemples](Poweshell_Windows)**
+- **[ACL's Windows-Linux Exemples](ACL_Windows_Linux)**
 
 # Act 2
 - **[Tipus Còpies de seguretat](Còpies-de-seguretat)**
