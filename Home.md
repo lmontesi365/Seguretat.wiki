@@ -13,8 +13,10 @@
 - **[Antivirus Linux](antivirus_Linux)**
 
 ### Windows
-- **[PowerShell a Windows](Powershell_Windows)**
+
 - **[Políticas de contrasenyes Windows](Polítiques_Windows)**
+- **[Llista de control d'Accés a Windows](ACL_Windows)**
+- **[PowerShell a Windows](Powershell_Windows)**
 
 # Act 2
 - **[Tipus Còpies de seguretat](Còpies-de-seguretat)**
