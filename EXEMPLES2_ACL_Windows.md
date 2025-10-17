@@ -1,4 +1,4 @@
-# Gestió de Permisos amb ACLs: Windows i Linux
+# Gestió de Permisos amb ACLs: Windows
 
 Les **Llistes de Control d'Accés** (ACL, de l'anglès *Access Control List*) són un mecanisme de seguretat que permet definir permisos d'accés a fitxers i directoris de manera molt més granular i específica que els sistemes de permisos tradicionals. Aquesta guia explora com funcionen i com es gestionen a Windows i Linux.
 
