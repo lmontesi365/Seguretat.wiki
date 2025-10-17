@@ -16,9 +16,9 @@
 
 - **[Políticas de contrasenyes Windows](Polítiques_Windows)**
 - **[Llista de control d'Accés a Windows](ACL_Windows)**
-* - **[EXEMPLES ACL's Windows](EXEMPLES_ACL_Windows)** 
-* - **[EXEMPLES 2 ACL's Windows](EXEMPLES2_ACL_Windows)** 
-- **[ACL's Windows-Linux Exemples](ACL_Windows_Linux)**
+* - **[ACL's Windows-Linux Exemples](ACL_Windows_Linux)**
+* - **[EXEMPLES ACL's Windows](EXEMPLES2_ACL_Windows)** 
+
 
 # Act 2
 - **[Tipus Còpies de seguretat](Còpies-de-seguretat)**
