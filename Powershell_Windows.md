@@ -168,5 +168,3 @@ ls -ld /ruta/al/recurs
 ```
 
 ---
-
-Fi de la guia.
