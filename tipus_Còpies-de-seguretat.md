@@ -2,9 +2,6 @@
 
 Les còpies de seguretat no han d'estar al mateix dispositiu que les dades originals: si el suport falla o hi ha un desastre físic, perdríem tot. L'estratègia 3-2-1 és una regla simple i provada per garantir redundància i recuperabilitat.
 
-*Figura: Diagrama resum (substituïu per una imatge real quan estigui disponible).*
-
-
 ## Principi
 Conservar múltiples còpies en mitjans i ubicacions diferents per minimitzar el risc de pèrdua permanent de dades.
 
