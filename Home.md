@@ -23,6 +23,7 @@
 # Act 2
 - **[Còpies de seguretat](Còpies-de-seguretat)**
 - **[Tipus de Còpies](tipus_Còpies-de-seguretat)**
+- **[ 3 Tipus de Còpies]( 3tipus_Còpies-de-seguretat)**
 ### Linux
 - **[Linux](Linux)**
 ### Windows
