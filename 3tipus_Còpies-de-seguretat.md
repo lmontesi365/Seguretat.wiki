@@ -40,7 +40,7 @@ Exemples d'implementació del bloc:
 - Vols recuperar tota una base de dades a l'estat d'una hora concreta: utilitza backups coherents amb la BD (dump consistent o snapshot d'instància) i considera còpies contínues o replicació per RPO curt.
 
 ## Referències i enllaços
-- Vegeu també: [Estrategia 3-2-1 de còpia de seguretat](./estrategia-3-2-1.md)  
+- Vegeu també: [Estrategia 3-2-1 de còpia de seguretat](./tipus_Còpies-de-seguretat#regla-3-2-1-explicada)  
 - Eines recomanades: rsync, borgbackup, restic, mysqldump/pg_dump, LVM snapshots, Clonezilla.
 
 ---
