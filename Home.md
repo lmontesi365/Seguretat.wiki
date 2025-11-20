@@ -26,9 +26,8 @@
 - **[ 3 Tipus de Còpies]( 3tipus_Còpies-de-seguretat)**
 *  **[ Completa]( Completa_Còpies-de-seguretat)**
 *  **[ Incremental]( incremental_Còpies-de-seguretat)**
-*  1. 
-***
-**[ diferencial]( diferencial_Còpies-de-seguretat)**
+*  **[ diferencial]( diferencial_Còpies-de-seguretat)**
+
 ### Linux
 - **[Linux](Linux)**
 ### Windows
