@@ -24,9 +24,11 @@
 - **[Còpies de seguretat](Còpies-de-seguretat)**
 - **[Tipus de Còpies](tipus_Còpies-de-seguretat)**
 - **[ 3 Tipus de Còpies]( 3tipus_Còpies-de-seguretat)**
-* _ **[ Completa]( Completa:Còpies-de-seguretat)**
-*   _**[ Incremental]( incremental:Còpies-de-seguretat)**
-*  **[ diferencial]( diferencial:Còpies-de-seguretat)**
+*  **[ Completa]( Completa_Còpies-de-seguretat)**
+*  **[ Incremental]( incremental_Còpies-de-seguretat)**
+*  1. 
+***
+**[ diferencial]( diferencial_Còpies-de-seguretat)**
 ### Linux
 - **[Linux](Linux)**
 ### Windows
@@ -47,3 +49,5 @@ Glosari wiki
 
 
 
+
+***
