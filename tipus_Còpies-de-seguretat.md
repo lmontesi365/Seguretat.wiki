@@ -2,7 +2,6 @@
 
 Les còpies de seguretat no han d'estar al mateix dispositiu que les dades originals: si el suport falla o hi ha un desastre físic, perdríem tot. L'estratègia 3-2-1 és una regla simple i provada per garantir redundància i recuperabilitat.
 
-![Diagrama 3-2-1 de còpies de seguretat](https://via.placeholder.com/1200x400.png?text=3-2-1+Backup+Strategy)  
 *Figura: Diagrama resum (substituïu per una imatge real quan estigui disponible).*
 
 
@@ -13,6 +12,7 @@ Conservar múltiples còpies en mitjans i ubicacions diferents per minimitzar el
 - "3" — Tres còpies de les dades en total: l'original més almenys dues còpies de seguretat. Això evita que un únic incident esborri totes les versions.
 - "2" — Emmagatzemar les còpies en com a mínim dos tipus de mitjà diferents (per exemple: disc extern USB i NAS). Això redueix riscos relacionats amb fallades específiques d'un tipus de suport.
 - "1" — Tenir almenys una còpia fora del lloc (offsite) per protegir davant catàstrofes físiques (robatoris, incendis, inundacions). Pot ser una unitat física en una ubicació separada o una còpia al núvol.
+![3-2-1 Backup](./docs/images/5.backup-4da9ccd6.png)
 
 ## Exemples pràctics
 - Original: servidor de fitxers a l'oficina.
