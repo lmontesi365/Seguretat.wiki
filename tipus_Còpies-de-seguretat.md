@@ -5,6 +5,7 @@ Les còpies de seguretat no han d'estar al mateix dispositiu que les dades origi
 ![Diagrama 3-2-1 de còpies de seguretat](https://via.placeholder.com/1200x400.png?text=3-2-1+Backup+Strategy)  
 *Figura: Diagrama resum (substituïu per una imatge real quan estigui disponible).*
 
+
 ## Principi
 Conservar múltiples còpies en mitjans i ubicacions diferents per minimitzar el risc de pèrdua permanent de dades.
 
