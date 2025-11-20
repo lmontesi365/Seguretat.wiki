@@ -12,7 +12,8 @@ Conservar múltiples còpies en mitjans i ubicacions diferents per minimitzar el
 - "3" — Tres còpies de les dades en total: l'original més almenys dues còpies de seguretat. Això evita que un únic incident esborri totes les versions.
 - "2" — Emmagatzemar les còpies en com a mínim dos tipus de mitjà diferents (per exemple: disc extern USB i NAS). Això redueix riscos relacionats amb fallades específiques d'un tipus de suport.
 - "1" — Tenir almenys una còpia fora del lloc (offsite) per protegir davant catàstrofes físiques (robatoris, incendis, inundacions). Pot ser una unitat física en una ubicació separada o una còpia al núvol.
-![3-2-1 Backup](./docs/images/5.backup-4da9ccd6.png)
+<img width="577" height="277" alt="5 backup-4da9ccd6" src="https://github.com/user-attachments/assets/a7640505-6ffa-4e58-82d4-a2c44c556b82" />
+
 
 ## Exemples pràctics
 - Original: servidor de fitxers a l'oficina.
@@ -38,7 +39,3 @@ Un incendi o robatori pot destruir l'original i la còpia local; amb una còpia 
 - [ ] Prova de restauració feta recentment
 - [ ] Registre i alertes configurats
 
-## Notes per a la wiki
-- Per afegir una imatge real, pengeu-la a `docs/images/` i referencieu-la així:
-  `![3-2-1 Backup](./docs/images/3-2-1-diagram.png)`.  
-- Podeu adaptar els exemples a la vostra topologia (servidors, cloud provider, polítiques de retenció).
