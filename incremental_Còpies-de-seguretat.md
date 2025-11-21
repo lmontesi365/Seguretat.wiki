@@ -15,7 +15,7 @@
 - Nombre de blocs/cintes: múltiples — la completa + totes les incrementals successives.
 - Observació: si falta alguna incremental la cadena queda incompleta i la restauració pot fallar o quedar incompleta.
 
-![copy_inc](https://github.com/user-attachments/assets/ca636ef6-2132-47bd-a5f7-f1d4ceafa652)
+![copy_inc](https://github.com/user-attachments/assets/6a6dd8ba-8a0d-4550-9aac-2a65080b037a)
 
 ## Avantatges
 - Procés de backup més ràpid de tots.
