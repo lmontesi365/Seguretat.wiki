@@ -1,34 +1,36 @@
-# 2. Còpia de seguretat diferencial
+# 3. Còpia de seguretat incremental
 
 ## Què passa quan es fa la còpia i quan es restaura?
 
 ### Procés de còpia
-- Velocitat: mitjana.
-- Què copia: només les dades modificades des de l'última còpia completa (s'utilitza el bit de backup).
-- Evolució: la durada i la mida de la còpia poden augmentar amb el temps a mesura que s'acumulen més canvis.
-- Nombre de blocs/cintes: un per còpia (un fitxer o un suport per cada còpia diferencial).
-- Bit de backup: no s'esborra.
-
-![copy_inc](https://github.com/user-attachments/assets/a3507e7a-6f83-4ce1-9962-e08b8ff04abd)
+- Velocitat: molt alta.
+- Què copia: només les dades modificades des de l'última còpia (pot ser la darrera còpia completa o la darrera incremental). S'utilitza el bit de backup.
+- Bit de backup: sí, s'esborra (marca les dades com a copiate).
+- Nombre de blocs/cintes: un per còpia (un fitxer o un suport per cada incremental).
+- Observació: les còpies incrementals són petites i ràpides perquè només registren els canvis més recents.
 
 ### Procés de restauració
-- Velocitat: mitjana (pot variar segons la mida de la diferencial).
-- Requisits per restaurar: la darrera còpia completa i l'última còpia diferencial.
+- Velocitat: la més baixa de totes les estratègies (pot ser molt lent).
+- Requisits per restaurar: cal la darrera còpia completa i totes les còpies incrementals des de la completa fins al punt desitjat.
+- Nombre de blocs/cintes: múltiples — la completa + totes les incrementals successives.
+- Observació: si falta alguna incremental la cadena queda incompleta i la restauració pot fallar o quedar incompleta.
+
+![copy_inc](https://github.com/user-attachments/assets/ca636ef6-2132-47bd-a5f7-f1d4ceafa652)
 
 ## Avantatges
-- Restauració més ràpida que amb la política incremental (només cal la darrera completa + l'última diferencial).
-- Còpia més ràpida que una còpia completa.
-- Requereix menys espai que fer còpies completes freqüents.
+- Procés de backup més ràpid de tots.
+- Ocupa menys espai global que les còpies completes o diferencials.
+- Cada incremental pot contenir versions diferents de fitxers, facilitant la disponibilitat de punts temporals més freqüents.
 
 ## Inconvenients
-- Restauració més lenta que una còpia completa (cal combinar la completa i la diferencial).
-- Còpia més lenta que la incremental (la diferencial tendeix a créixer amb el temps).
-- Requereix més espai que la política incremental.
+- Restauració més lenta i complexa (cal aplicar la completa i totes les incrementals en ordre).
+- Requereix conservar totes les còpies de la cadena (si es perd una, es pot perdre la capacitat de restaurar fins aquell punt).
+- Per restaurar una versió concreta d’un fitxer cal localitzar l’increment on es troba.
 
 ## Recomanacions d'ús
-- Indicada quan es busca un equilibri entre temps de còpia i temps de restauració i s'accepta que les diferencials augmentin progressivament.
-- Fer una còpia completa periòdica per limitar la mida de les diferencials i reduir el temps de restauració
+- Indicada quan es prioritza la velocitat i l'estalvi d'espai durant la còpia.
+- Fer còpies completes periòdiques per truncar la cadena d'incrementals i reduir el temps de restauració.
+- Mantenir una política clara de retenció i verificació de la integritat de les còpies per evitar pèrdues de cadena.
 
-
-
-
+## Font
+- https://web.archive.org/web/20221207091151/http://www.expertosensistemas.com/estrategias-de-copias-de-seguridad-iii/
