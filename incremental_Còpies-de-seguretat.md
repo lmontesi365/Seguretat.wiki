@@ -1,0 +1,34 @@
+# 2. Còpia de seguretat diferencial
+
+## Què passa quan es fa la còpia i quan es restaura?
+
+### Procés de còpia
+- Velocitat: mitjana.
+- Què copia: només les dades modificades des de l'última còpia completa (s'utilitza el bit de backup).
+- Evolució: la durada i la mida de la còpia poden augmentar amb el temps a mesura que s'acumulen més canvis.
+- Nombre de blocs/cintes: un per còpia (un fitxer o un suport per cada còpia diferencial).
+- Bit de backup: no s'esborra.
+
+![copy_inc](https://github.com/user-attachments/assets/a3507e7a-6f83-4ce1-9962-e08b8ff04abd)
+
+### Procés de restauració
+- Velocitat: mitjana (pot variar segons la mida de la diferencial).
+- Requisits per restaurar: la darrera còpia completa i l'última còpia diferencial.
+
+## Avantatges
+- Restauració més ràpida que amb la política incremental (només cal la darrera completa + l'última diferencial).
+- Còpia més ràpida que una còpia completa.
+- Requereix menys espai que fer còpies completes freqüents.
+
+## Inconvenients
+- Restauració més lenta que una còpia completa (cal combinar la completa i la diferencial).
+- Còpia més lenta que la incremental (la diferencial tendeix a créixer amb el temps).
+- Requereix més espai que la política incremental.
+
+## Recomanacions d'ús
+- Indicada quan es busca un equilibri entre temps de còpia i temps de restauració i s'accepta que les diferencials augmentin progressivament.
+- Fer una còpia completa periòdica per limitar la mida de les diferencials i reduir el temps de restauració
+
+
+
+
