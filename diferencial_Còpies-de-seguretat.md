@@ -13,7 +13,7 @@
 - Velocitat: mitjana (pot variar segons la mida de la diferencial).
 - Requisits per restaurar: la darrera còpia completa i l'última còpia diferencial.
 
-![copy_inc](https://github.com/user-attachments/assets/e9d6d9b5-b76e-4861-9900-42d3804f5df8)
+![copy_dif](https://github.com/user-attachments/assets/1343a43a-ca32-4850-acfd-a396612a4b68)
 
 
 ## Avantatges
