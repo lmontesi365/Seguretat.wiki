@@ -27,6 +27,7 @@
 *  **[ Completa]( Completa_Còpies-de-seguretat)**
 *  **[ Incremental]( incremental_Còpies-de-seguretat)**
 *  **[ diferencial]( diferencial_Còpies-de-seguretat)**
+*  **[ exemple]( exemple_Còpies-de-seguretat)**
 
 ### Linux
 - **[Linux](Linux)**
