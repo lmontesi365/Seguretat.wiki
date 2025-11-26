@@ -30,7 +30,7 @@
 *  **[ exemple]( exemple_Còpies-de-seguretat)**
 
 ### Linux
-- **[Linux](Linux)**
+- **[Tipus de RAID](RAID)**
 ### Windows
 - **[Windows](Windows)**
 # Act 3
